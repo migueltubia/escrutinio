@@ -1,34 +1,36 @@
-## Qué tipo de propuesta sale adelante
-- Decretos ley: 75 de 75 en la X, 57 de 59 en la XII, 94 de 95 en la XIV y 43 de 54 en la XV.
-- Leyes: 151 de 274 en la X; 103 de 217 en la XIV; 33 de 169 en la XV.
-- Mociones: 43 de 224 en la X; 92 de 129 en la XII; 87 de 189 en la XV.
-- PNL: 80 de 154 en la X; 85 de 109 en la XII; 92 de 135 en la XV. Ojo, una PNL aprobada no cambia ninguna ley.
+## Cuántas votaciones se ven y cuántas salen
+- En la legislatura X hubo 5.836 votaciones; en la XII, 2.307; en la XIV, 6.583; en la XV, 2.175.
+- De las leyes votadas en la X salieron 151 de 274; en la XII, 31 de 118; en la XIV, 103 de 217; en la XV, 33 de 169.
+- Ojo, una PNL aprobada no cambia ninguna ley: en la X salieron 80 de 154; en la XII, 85 de 109; en la XIV, 71 de 133; en la XV, 92 de 135.
 
-## Qué sale según quién lo presenta
-- Gobierno: 142 de 142 leyes en la X, 13 de 14 en la XII, 74 de 74 en la XIV y 21 de 23 en la XV.
-- PP: 58 de 58 PNL en la X, 30 de 38 en la XII y 37 de 45 en la XV.
-- PSOE: 25 de 26 PNL en la XII, 37 de 37 en la XIV y 36 de 39 en la XV.
-- VOX: 0 de 49 mociones en la XIV y 1 de 64 en la XV; 0 de 14 leyes en la XIV y 0 de 16 en la XV.
-- UP: 29 de 37 mociones en la XII.
+## Qué sale adelante según quién lo presenta
+- En la X, el Gobierno sacó 142 leyes de 142; el PP sacó 58 PNL de 58.
+- En la XIV, el PSOE sacó 37 PNL de 37 y 17 leyes de 17; VOX sacó 0 leyes de 14 y 0 PNL de 20.
+- En la XV, el PP sacó 46 mociones de 66 y 37 PNL de 45; VOX sacó 1 moción de 64.
 
-## Cuánto sale según el tema
-- Presupuestos y finanzas públicas: 40 de 48 leyes y decretos ley; 12 de 36 PNL y mociones.
-- Vivienda y urbanismo: 14 de 49 leyes y decretos ley; 13 de 39 PNL y mociones.
-- Digital y tecnología: 11 de 16 leyes y decretos ley; 14 de 17 PNL y mociones.
-- Justicia: 60 de 170 leyes y decretos ley; 15 de 49 PNL y mociones.
+## Cuánto coinciden los grupos al votar
+- La coincidencia más alta en la X fue IU-ICV-Mixto con 80%; en la XII, UP-ERC con 77%; en la XIV, UP-PSOE con 85%; en la XV, Mixto-Sumar y Bildu-ERC con 85%.
+- La más baja en la X fue Mixto-PP con 18%; en la XII, ERC-PP con 26%; en la XIV, Bildu-VOX con 19%; en la XV, Sumar-VOX y Bildu-VOX con 13%.
+- En la XIV, UP y PSOE coincidieron el 100% en Agricultura, pesca y mundo rural (80 votaciones) y el 36% en Defensa (25 votaciones).
 
-## Votaciones que se deciden por poco
-- Por 5 votos o menos: 11 en la X, 29 en la XII, 27 en la XIV y 186 en la XV.
-- En la X, el PP aparece en 991 votaciones decisivas en las que con abstenerse bastaba; CiU, en 1.
-- En la XIV, el PSOE aparece en 574; en la XV, en 343. En la XV, el PP en 314 y Sumar en 302.
+## Los temas que más se votan
+- En la X: Economía, empresa y consumo 103; Justicia 80; Empleo y relaciones laborales 63.
+- En la XIV: Instituciones y calidad democrática 82; Economía, empresa y consumo 81; Justicia 59.
+- En la XV: Instituciones y calidad democrática 86; Justicia 78; Sanidad 56 y Economía, empresa y consumo 56.
+- En la XIV, la etiqueta covid-19 aparece 78 veces.
 
-## Grupos que votan más parecido
-- Mayor parecido: IU-ICV y Mixto 80% en la X; UP y ERC 77% en la XII; UP y PSOE 85% en la XIV; Mixto y Sumar 85% en la XV.
-- Menor parecido: Mixto y PP 18% en la X; ERC y PP 26% en la XII; Bildu y VOX 19% en la XIV; Bildu y VOX 13% en la XV.
-- El parecido cambia por tema: PP y PSOE, 76% en Defensa y 3% en Energía en la X; UP y PSOE, 100% en Agricultura y 36% en Defensa en la XIV.
+## Cuántas votaciones se deciden por pocos votos
+- En la X, 11 votaciones se decidieron por 5 votos o menos.
+- En la XII, 29; en la XIV, 27; en la XV, 186.
+- En la XV, bastaba con abstenerse para decidir en 343 votaciones en el caso del PSOE, 314 en el del PP y 302 en el de Sumar.
+
+## Las leyes que más se citan como afectadas
+- El Código Penal (Ley Orgánica 10/1995) aparece 48 veces.
+- La Ley Orgánica del Poder Judicial aparece 34 veces; la Ley Orgánica del Régimen Electoral General, 21.
+- El Reglamento del Congreso aparece 15 veces; la Ley de Estabilidad Presupuestaria, 10.
 
 ## Qué hay que tener en cuenta
-- Las cifras de votadas, salen y rechazadas no siempre suman el total: en la XII, ley 118 votadas, 31 salen y 22 rechazadas.
-- Los temas más votados cambian según la legislatura: Economía 103 en la X; covid-19 78 en la XIV; Instituciones 86 en la XV.
-- El parecido entre grupos depende del tema: PP y PSOE, 76% en Defensa y 3% en Energía en la X.
-- Las votaciones por 5 votos o menos no son iguales en todas las legislaturas: 11 en la X y 186 en la XV.
+- En la X salieron 80 PNL de 154, pero una PNL aprobada no cambia ninguna ley.
+- La coincidencia más alta de la XV es del 85% (Mixto-Sumar y Bildu-ERC), pero mide votaciones en que coinciden, no pactos.
+- Bastar con abstenerse no significa apoyar la propuesta: en la XV el PSOE suma 343 votaciones decisivas así.
+- Votar distinto al propio grupo se mide en votaciones de fondo: en la XIV Mixto llega al 78,4% y UP al 0,5%.

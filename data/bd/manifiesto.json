@@ -1,6 +1,6 @@
 {
  "comun": {
-  "huella": "cdbaf58992fa34d868c0e94cb0a36c02c1fecafcf67d042b7bed9c722e178d34",
+  "huella": "cef1929a5255431ef6201ab6a4d9e4926cdd47e310e1a9d6563b545091ac511b",
   "bytes": 372736
  },
  "congreso/leg10": {
@@ -39,9 +39,9 @@
   "bytes": 13950976
  },
  "congreso/leg15": {
-  "huella": "bd3bffdae0faf08612431a06937dbc1d7f3d8300aa9b3466784a04576beec186",
+  "huella": "82d337aea7cae867f2bd8666bdaf4fcd2dc761cb6b6b05a7625018db3d3e170e",
   "votaciones": 2175,
-  "iniciativas": 1922,
+  "iniciativas": 1925,
   "fichas": 932,
   "bytes": 7245824
  },
@@ -74,11 +74,11 @@
   "bytes": 2187264
  },
  "parl-AN/leg13": {
-  "huella": "1acc17a116240a09a1a98b0fb05fe5ee461b71ca9d590330a16573da206bda5e",
-  "votaciones": 60,
-  "iniciativas": 34,
+  "huella": "bc1a3f5257174864a8ab49189737825c0d82fa86d5563a98a96bbd58960adea6",
+  "votaciones": 124,
+  "iniciativas": 35,
   "fichas": 3,
-  "bytes": 221184
+  "bytes": 282624
  },
  "parl-AR/leg10": {
   "huella": "86c1c0caece9ee20591e21419abae7d638e2312259615dee134c4ec572d7c433",
@@ -116,9 +116,9 @@
   "bytes": 1949696
  },
  "parl-AS/leg12": {
-  "huella": "b84df9b6133d97b79ef9d9203c6f5cfbd79526dfad3b269ac13ef1fbf3b9207d",
-  "votaciones": 1554,
-  "iniciativas": 273,
+  "huella": "49055f74174fe96acd94458923679308bfc7aa3bc0f82f573f36771902988168",
+  "votaciones": 1556,
+  "iniciativas": 274,
   "fichas": 254,
   "bytes": 1093632
  },
@@ -200,7 +200,7 @@
   "bytes": 1208320
  },
  "parl-CN/leg11": {
-  "huella": "f5f36bf015d359f3c0fd2d495fc81a6e0a952a2c48e34623363e58a08c7a2526",
+  "huella": "f5d90407b0a624d7096ff004c5f160adad44ac9ea388085d35d83106ed1199ca",
   "votaciones": 883,
   "iniciativas": 736,
   "fichas": 418,
@@ -228,11 +228,11 @@
   "bytes": 1056768
  },
  "parl-CB/leg11": {
-  "huella": "7fa7001ff62305d7ef6ce7c1eeb322f8c252f639fe2f823b1d2580806b638822",
-  "votaciones": 1106,
-  "iniciativas": 747,
+  "huella": "1928a6d1c44f6f46ab472c0b1c88c17941f42e43c61a11decfd9068c71f322e2",
+  "votaciones": 1190,
+  "iniciativas": 748,
   "fichas": 0,
-  "bytes": 1183744
+  "bytes": 1232896
  },
  "parl-CL/leg9": {
   "huella": "062486399c78f9051fdda8092795fdd2fdfc86f9f49bea6a6781d5946e6c62bd",
@@ -382,9 +382,9 @@
   "bytes": 831488
  },
  "parl-EX/leg12": {
-  "huella": "aee10cf835454a942000a8fdf86b85666015f5fee8cc87027c1e2270c7508426",
-  "votaciones": 133,
-  "iniciativas": 78,
+  "huella": "37a157dd78285eeb432d1751f954f40ce6fabde295e9245e028ef99d62163bbc",
+  "votaciones": 137,
+  "iniciativas": 81,
   "fichas": 52,
   "bytes": 356352
  },
@@ -403,11 +403,11 @@
   "bytes": 1236992
  },
  "parl-GA/leg12": {
-  "huella": "d156a819bca32edd698d531eb18ef7b99d54d9fd3a9661d9bbdf2b1ccce52521",
-  "votaciones": 690,
-  "iniciativas": 501,
+  "huella": "9541c641aae9bd24721fefaa983ae6496f50586f0b49064b619a6e43675a4c24",
+  "votaciones": 697,
+  "iniciativas": 502,
   "fichas": 458,
-  "bytes": 905216
+  "bytes": 909312
  },
  "parl-MC/leg9": {
   "huella": "16a86a501fa622b81ca23aa906d10e5fc496166c34ed7a89cff20f43c1e1de03",
@@ -550,11 +550,11 @@
   "bytes": 1298432
  },
  "jjgg-alava/leg12": {
-  "huella": "3efd4d5bd04229fb308fa3e1c345b2e2b9de835b1a7f5b47897f08eced8b78d9",
-  "votaciones": 590,
-  "iniciativas": 618,
+  "huella": "315f5c224e1251bc49362f3b9531f79aacefd60224dbe55b2c7fceecd97faa4c",
+  "votaciones": 594,
+  "iniciativas": 620,
   "fichas": 311,
-  "bytes": 1032192
+  "bytes": 1040384
  },
  "jjgg-bizkaia/leg6": {
   "huella": "20ef1a4a8b32b59c9e1420334d825b3ef92f630d33e4a106f76cadc2d87d7756",
@@ -718,16 +718,16 @@
   "bytes": 1568768
  },
  "ayto-alicante/leg12": {
-  "huella": "8b374631903f1548b52a85db7e950f4b021d3f59ea564d1957d32fe869fabe0a",
-  "votaciones": 657,
-  "iniciativas": 644,
+  "huella": "151ed9cd2eec072e985f41eed2390b753643233b7c9030b9c2c58f1f5e14a065",
+  "votaciones": 664,
+  "iniciativas": 651,
   "fichas": 607,
-  "bytes": 1114112
+  "bytes": 1118208
  },
  "ayto-badalona/leg10": {
-  "huella": "91816e9ac9001dc232335c8e3897edddc06f1a1b120a2e97a2d57a2df20b1de8",
-  "votaciones": 1495,
-  "iniciativas": 1251,
+  "huella": "667609243eb27bbe871c553d1f51bba9973d1400d8140eb1039880e35073c3c5",
+  "votaciones": 1496,
+  "iniciativas": 1252,
   "fichas": 0,
   "bytes": 1474560
  },
@@ -760,9 +760,9 @@
   "bytes": 303104
  },
  "ayto-calella/leg10": {
-  "huella": "bfcf0cc4c4b48d46601710ee3214cfe13d75a8f7567fb8ffd6a19494aa3d856e",
-  "votaciones": 244,
-  "iniciativas": 222,
+  "huella": "6d617fabc510412d1d1ec83c358bece099eb9274cf8ff269f9ea428322b3e06c",
+  "votaciones": 245,
+  "iniciativas": 223,
   "fichas": 0,
   "bytes": 356352
  },
@@ -879,16 +879,16 @@
   "bytes": 524288
  },
  "ayto-esplugues-de-llobregat/leg12": {
-  "huella": "0f1b3602407d94b33241472f8986e7f4908e7762a1bba0a27b9c58e11ab2ad2b",
-  "votaciones": 310,
-  "iniciativas": 296,
+  "huella": "a0f887d4d63f78bbfd47e69380cffc5e22d749e225ff46b863144830bf1bbcb9",
+  "votaciones": 319,
+  "iniciativas": 305,
   "fichas": 0,
-  "bytes": 389120
+  "bytes": 397312
  },
  "ayto-les-franqueses-del-valles/leg10": {
-  "huella": "7cad35ac418e1515db91a76236398b9645831f62d1ff538d17c6389b27779a84",
-  "votaciones": 339,
-  "iniciativas": 324,
+  "huella": "8ee6b3b5272502bc9cd1ec675d201cc3aad8e592fdf2f176752b64ae33df0e2b",
+  "votaciones": 340,
+  "iniciativas": 325,
   "fichas": 0,
   "bytes": 454656
  },
@@ -928,9 +928,9 @@
   "bytes": 413696
  },
  "ayto-granollers/leg10": {
-  "huella": "81f92296a76b754bbe5fad16bcf3e98ec054424e17eb9e34686adf4bfb5ed52a",
-  "votaciones": 496,
-  "iniciativas": 482,
+  "huella": "6b263d94ebf2444cdbf5f53792a6ed928d3f5f918097b9467cdad16c4a19df2c",
+  "votaciones": 497,
+  "iniciativas": 483,
   "fichas": 0,
   "bytes": 552960
  },
@@ -970,9 +970,9 @@
   "bytes": 860160
  },
  "ayto-igualada/leg10": {
-  "huella": "f9f5bea7319398f76018858a02c2aad14241261357a452ae2a0612e6df358a2d",
-  "votaciones": 795,
-  "iniciativas": 736,
+  "huella": "08a5244b9b6f6b66049216366a5b5918d709992f4883b117bf71a19f2435e8b2",
+  "votaciones": 796,
+  "iniciativas": 737,
   "fichas": 0,
   "bytes": 856064
  },
@@ -991,9 +991,9 @@
   "bytes": 458752
  },
  "ayto-manlleu/leg10": {
-  "huella": "ad8a4da7f373c0b1d430e5f390abb11b70b891f4c827d41d21593890febaabfe",
-  "votaciones": 425,
-  "iniciativas": 374,
+  "huella": "2571500dc2a7fdb3e6e8aab471f8fb4edcf8cb7387953f2ee4fc158574540972",
+  "votaciones": 426,
+  "iniciativas": 375,
   "fichas": 0,
   "bytes": 475136
  },
@@ -1012,9 +1012,9 @@
   "bytes": 483328
  },
  "ayto-manresa/leg10": {
-  "huella": "6d4c3baa83b975ffe1a9ac2295d5f057ea7c10319f05e7ecbca9020350b6b90f",
-  "votaciones": 683,
-  "iniciativas": 614,
+  "huella": "c6dd178efd74526e9f1fab1a4f72465c91be1f3d12412f1c58f7dee34bc4033f",
+  "votaciones": 684,
+  "iniciativas": 615,
   "fichas": 0,
   "bytes": 737280
  },
@@ -1047,9 +1047,9 @@
   "bytes": 331776
  },
  "ayto-martorell/leg12": {
-  "huella": "3c04562acbd034925fb1232fdf7451d31dbc0ab6bcd037e66fa6c1a38bfd54f3",
-  "votaciones": 201,
-  "iniciativas": 159,
+  "huella": "dd85cf16095e32762267345fc0ad1051051c43120984679d9d39572aa844e242",
+  "votaciones": 208,
+  "iniciativas": 163,
   "fichas": 2,
   "bytes": 282624
  },
@@ -1096,11 +1096,11 @@
   "bytes": 569344
  },
  "ayto-molins-de-rei/leg10": {
-  "huella": "a6acf95da0f59b5c2124fab0fa50ad89e13631f15e40ce129d7952b1d33a6c30",
-  "votaciones": 582,
-  "iniciativas": 556,
+  "huella": "d9b41d53f34060cadd0bb57b813b07300914442b89b061f4ddf64189ded3efa5",
+  "votaciones": 584,
+  "iniciativas": 558,
   "fichas": 0,
-  "bytes": 679936
+  "bytes": 684032
  },
  "ayto-molins-de-rei/leg11": {
   "huella": "218dcf25f9f16f06ce088889eaf1a81645c6adf67ee2441622ae0bd794cca1fa",
@@ -1110,11 +1110,11 @@
   "bytes": 606208
  },
  "ayto-molins-de-rei/leg12": {
-  "huella": "b9ae71712de38abe67d442efd50168e1dac79d543b8950a8b7b27fb47a85e831",
-  "votaciones": 390,
-  "iniciativas": 346,
+  "huella": "b7e8e57c9494ed19d76fcae577f6e20758a81efd5c08f227e030ee9ca2d3a26b",
+  "votaciones": 393,
+  "iniciativas": 348,
   "fichas": 0,
-  "bytes": 479232
+  "bytes": 483328
  },
  "ayto-mollet-del-valles/leg10": {
   "huella": "13878a6a502a77e346a97cd7b7425e6a3613d7f7d91c7651dd713140e787875c",
@@ -1173,9 +1173,9 @@
   "bytes": 344064
  },
  "ayto-pineda-de-mar/leg10": {
-  "huella": "daa92d0173127c19dd7e5d278c2863fe8f0ab9123251a9f821ff126fc4c77627",
-  "votaciones": 300,
-  "iniciativas": 267,
+  "huella": "0ddb4cd9554db40dbcb1c599b7f5dd5c337163b48ededa9c9cddbfc8bf4b5bf7",
+  "votaciones": 301,
+  "iniciativas": 268,
   "fichas": 0,
   "bytes": 397312
  },
@@ -1194,9 +1194,9 @@
   "bytes": 319488
  },
  "ayto-el-prat-de-llobregat/leg10": {
-  "huella": "c6a05720eafd448990fce6e0524da2ac585ef23e7ca03a92a9a9525afc64c275",
-  "votaciones": 560,
-  "iniciativas": 501,
+  "huella": "7ede1cec2adbba66581a134f3af3703ce3bbb71826ed98b389463b2e125f369d",
+  "votaciones": 561,
+  "iniciativas": 502,
   "fichas": 0,
   "bytes": 561152
  },
@@ -1229,60 +1229,60 @@
   "bytes": 450560
  },
  "ayto-ripollet/leg12": {
-  "huella": "133b87c793ee247b1054f6185ba02df70729da6b5319d1e31ad0aab248d4fae1",
-  "votaciones": 291,
-  "iniciativas": 237,
-  "fichas": 0,
-  "bytes": 360448
+  "huella": "7b7919f8fde6049e022eac3acb07b0c7851b1bcd5df07f7371a1b8fe8072e275",
+  "votaciones": 302,
+  "iniciativas": 247,
+  "fichas": 241,
+  "bytes": 462848
  },
  "ayto-rubi/leg10": {
-  "huella": "71ac14ab311153c24b411ef3e6263ea6beb10e6b1ede4b6c2f56e3a14895d969",
+  "huella": "64bbb1990e6848646c9e4d6f3fe8fe1832404eaa7aae383ea992d51d0052bf1a",
   "votaciones": 776,
   "iniciativas": 667,
-  "fichas": 0,
-  "bytes": 880640
+  "fichas": 667,
+  "bytes": 1269760
  },
  "ayto-rubi/leg11": {
-  "huella": "7cefbfca4e6d5070e702946e1e21ba74a65621a424a996a2295706cbfd6dab5a",
+  "huella": "1211da802b5bbcc232ef26dcdaf59f3d0e1c2412359f4ae5ff20acb66757df88",
   "votaciones": 903,
   "iniciativas": 755,
-  "fichas": 0,
-  "bytes": 876544
+  "fichas": 755,
+  "bytes": 1187840
  },
  "ayto-rubi/leg12": {
-  "huella": "1c4c61c61dcd8805af352afcb2725f65737aa4ed5ec9145967f3a4b49fbfe493",
+  "huella": "7ae0b3afcd3e9b434db1b9cecb055970693062183c396b093d56d004041615b4",
   "votaciones": 649,
   "iniciativas": 527,
-  "fichas": 26,
-  "bytes": 729088
+  "fichas": 527,
+  "bytes": 950272
  },
  "ayto-sabadell/leg10": {
-  "huella": "3cfacfbff5d74cfa79fcd7ee5a0945b8044349f534e53b9d80a6fd540c4dfe91",
+  "huella": "238bd3b3b2d29478ffdfa0d37bcbeee4c694d31b235c70d6813d97180db0ccff",
   "votaciones": 805,
   "iniciativas": 787,
-  "fichas": 0,
-  "bytes": 921600
+  "fichas": 787,
+  "bytes": 1277952
  },
  "ayto-sabadell/leg11": {
-  "huella": "4d70b13de7810aa2837e3ce44daadb115956b4e7ea7690de3fd1bc9ca7e29509",
+  "huella": "ebd683015638564546b2ffd1e953e0d8d21831eb6007600b99b52fefd854a013",
   "votaciones": 810,
   "iniciativas": 750,
-  "fichas": 0,
-  "bytes": 860160
+  "fichas": 750,
+  "bytes": 1183744
  },
  "ayto-sabadell/leg12": {
-  "huella": "66507d5daeb66937dbc6d9cd299f6c6d445dfb38b09e0e5898809cf18dbf6a83",
+  "huella": "fa403dc918d17219383745c27b3377d0e4f6b90d30d361a80ae05cb928c28ce8",
   "votaciones": 804,
   "iniciativas": 751,
-  "fichas": 0,
-  "bytes": 864256
+  "fichas": 751,
+  "bytes": 1196032
  },
  "ayto-sant-adria-de-besos/leg10": {
-  "huella": "c0a7d4598726f95c2abedae80c98903663f3fe238ecbcc9ffcc45f8681b45093",
+  "huella": "c3c97985e25912babe437132cfcbba859023c384513bfb0158e0f0a0ae9177e8",
   "votaciones": 535,
   "iniciativas": 444,
-  "fichas": 127,
-  "bytes": 684032
+  "fichas": 444,
+  "bytes": 811008
  },
  "ayto-sant-adria-de-besos/leg11": {
   "huella": "abdbe46dffb2e8b4c49daf2b78c23566921c8e92a87991d1bac2232adeae3cd0",
@@ -1327,11 +1327,11 @@
   "bytes": 569344
  },
  "ayto-sant-cugat-del-valles/leg10": {
-  "huella": "c6b1d84f9adfda6869df18007341b8d4d8c1d408b5ca289d219b1ebc374fa16b",
+  "huella": "611748bcd44f5000b8233295c8453eb308274112e646a062639e904f239594f5",
   "votaciones": 850,
   "iniciativas": 693,
-  "fichas": 673,
-  "bytes": 1220608
+  "fichas": 693,
+  "bytes": 1228800
  },
  "ayto-sant-cugat-del-valles/leg11": {
   "huella": "dd416719b845b7aab7fa1ebaa49c48694de54c8f4aeea134956941546fd625bf",
@@ -1348,11 +1348,11 @@
   "bytes": 1282048
  },
  "ayto-sant-feliu-de-llobregat/leg10": {
-  "huella": "22c715fce8a81379f1a85235abaee4c3080a8d0e97d072662451446b1ddb8fe0",
+  "huella": "2ee230dc79bf11bdd4c6de7d02ef7a572e1c8627c0e54adbb4b84aca0b49952d",
   "votaciones": 745,
   "iniciativas": 700,
-  "fichas": 665,
-  "bytes": 966656
+  "fichas": 700,
+  "bytes": 978944
  },
  "ayto-sant-feliu-de-llobregat/leg11": {
   "huella": "d3059f0f575dae355fe9730f46d99a3b6e1b18ef8693549be1ab59a8c9ea6f4d",
@@ -1383,10 +1383,10 @@
   "bytes": 512000
  },
  "ayto-vilassar-de-mar/leg10": {
-  "huella": "c12f5c5625bd8e9884fa1b47cda4d9c9b925f674e95648c72fa1cf47073fc957",
+  "huella": "7407cf1ce80b33440a85030fa3ca44aae0c63650a970c8ed85500ef7dcd5eab2",
   "votaciones": 359,
   "iniciativas": 337,
-  "fichas": 329,
+  "fichas": 337,
   "bytes": 655360
  },
  "ayto-vilassar-de-mar/leg11": {
@@ -1404,11 +1404,11 @@
   "bytes": 520192
  },
  "ayto-sant-just-desvern/leg10": {
-  "huella": "57a7b1a6f7ba235d637f118fadd5e9184d5322bb4c0cbf0f9aa314eda95cbc62",
+  "huella": "a63558c750972418af99a50bd6c4f071ea79b8218cf2205d10d26f726e8001e8",
   "votaciones": 487,
   "iniciativas": 432,
-  "fichas": 418,
-  "bytes": 761856
+  "fichas": 432,
+  "bytes": 765952
  },
  "ayto-sant-just-desvern/leg11": {
   "huella": "58211de1a4bf067f8b9d39afe4edaac9c777a7cc6a0d58753d6918e9f2d2aff2",
@@ -1446,11 +1446,11 @@
   "bytes": 1531904
  },
  "ayto-sant-quirze-del-valles/leg10": {
-  "huella": "4dd073086b216cd5cb59e701d25bf3a36ff103e7297c39c52f1565f545032472",
+  "huella": "2dee17831f3ca1758e2466038c01c327aa7b6fb2f567904aa3de172023c991a5",
   "votaciones": 430,
   "iniciativas": 403,
-  "fichas": 394,
-  "bytes": 634880
+  "fichas": 403,
+  "bytes": 638976
  },
  "ayto-sant-quirze-del-valles/leg11": {
   "huella": "35fa338e9bdae8481384bff253e2404cdfd89f1462fc2d9e9e5decb0eae3dd35",
@@ -1481,11 +1481,11 @@
   "bytes": 331776
  },
  "ayto-barbera-del-valles/leg10": {
-  "huella": "932d954b1197f3aedd7b3bb6de8d43d4201e7475ce37a08c24c0886a97938697",
-  "votaciones": 293,
-  "iniciativas": 233,
-  "fichas": 222,
-  "bytes": 471040
+  "huella": "f3f9cc954d8885469516283c0b75b73a1e7ba7ae0f9e8454517693c1485ec8dd",
+  "votaciones": 294,
+  "iniciativas": 234,
+  "fichas": 234,
+  "bytes": 475136
  },
  "ayto-barbera-del-valles/leg11": {
   "huella": "808f152528d2a92e6a025b45cf3b70a7c3d0e881ef7a827858202ed2b604c0be",
@@ -1537,10 +1537,10 @@
   "bytes": 573440
  },
  "ayto-cerdanyola-del-valles/leg10": {
-  "huella": "29795a7d15aa1e1dfeecb57ac061bf40eed2ad5167c467865fc80e1f9030fdca",
-  "votaciones": 706,
-  "iniciativas": 650,
-  "fichas": 644,
+  "huella": "66a40b449e0dc7317e93e1e1f3421348180a2e1d66fc2b402bf09e76e83ef44f",
+  "votaciones": 707,
+  "iniciativas": 651,
+  "fichas": 651,
   "bytes": 1064960
  },
  "ayto-cerdanyola-del-valles/leg11": {
@@ -1551,7 +1551,7 @@
   "bytes": 1191936
  },
  "ayto-cerdanyola-del-valles/leg12": {
-  "huella": "36916bbe7cd429cd2e033ed77ebe7c5828e4c7eb831c28312d799fb40263ebf0",
+  "huella": "bbcb334762339aa365e79e4260ee30ebf163e95c38fc3f0d67be774c43b8b3d0",
   "votaciones": 930,
   "iniciativas": 860,
   "fichas": 860,
@@ -1579,11 +1579,11 @@
   "bytes": 929792
  },
  "ayto-vic/leg10": {
-  "huella": "919360886d6efecb3d144538371c008040bdc650c9a4db30d62a71961a0f5a1c",
+  "huella": "57c05084e1fa97559a5ea30bbe6da6f386e60165f9125fb9826c2e27ef49023e",
   "votaciones": 727,
   "iniciativas": 654,
-  "fichas": 647,
-  "bytes": 991232
+  "fichas": 654,
+  "bytes": 995328
  },
  "ayto-vic/leg11": {
   "huella": "2bd45b6af7ac07cc3150265447ddfef0b0351ff3dd7f6923fd81d22e91615e95",
@@ -1600,11 +1600,11 @@
   "bytes": 913408
  },
  "ayto-viladecans/leg10": {
-  "huella": "e6f6a79f36ec170719fcc2fb5a32e447f0e5111020f5cbb36901a011242bcde7",
+  "huella": "acb11a3086bcf97ada3b480a03c65a5c27c43420b25a3b73b4347ac6cfb72c11",
   "votaciones": 595,
   "iniciativas": 578,
-  "fichas": 560,
-  "bytes": 942080
+  "fichas": 578,
+  "bytes": 946176
  },
  "ayto-viladecans/leg11": {
   "huella": "0a8d8bfcfddd6808951b6200aaf287a2af730e644ab38585195c0aafd8245412",
@@ -1621,11 +1621,11 @@
   "bytes": 733184
  },
  "ayto-vilafranca-del-penedes/leg10": {
-  "huella": "1d3f598a213f65c2a1568b39fbba47d4be12b9578e947e37fcca7d45b23fdd14",
+  "huella": "094bce8001ef36e0196daa35ab8529a7d8ddf70fde4bb2eed349a3caf16a00fb",
   "votaciones": 364,
   "iniciativas": 325,
-  "fichas": 305,
-  "bytes": 557056
+  "fichas": 325,
+  "bytes": 569344
  },
  "ayto-vilafranca-del-penedes/leg11": {
   "huella": "13fb9efae409d2e0dcc46ef9b07990ba9f42befacf13bbd02be5cd1f10339938",
@@ -1642,11 +1642,11 @@
   "bytes": 512000
  },
  "ayto-vilanova-i-la-geltru/leg10": {
-  "huella": "c2920b034216728f92d77d32bbdb6f6b07770c8d78c342aec744917b285a7ec7",
+  "huella": "93d660a857c21a1afd6689503c27e8ea3b2c4101da23667ca8fd8ccdb9e331ae",
   "votaciones": 892,
   "iniciativas": 797,
-  "fichas": 758,
-  "bytes": 1261568
+  "fichas": 797,
+  "bytes": 1282048
  },
  "ayto-vilanova-i-la-geltru/leg11": {
   "huella": "8a28da617506c9cbced44dc2ee3a0941649e541d8904a0d63e5801d755bb3790",
@@ -1691,11 +1691,11 @@
   "bytes": 1556480
  },
  "ayto-banyoles/leg10": {
-  "huella": "45f79efed5353f44cc1bf13a3f8ae5363d3ae38fbf52fc2140effc373bbf646c",
+  "huella": "5affae59d02dcd7a50da097e7049f965a0cc70aaa44dacc59f77991dc8615e27",
   "votaciones": 266,
   "iniciativas": 258,
-  "fichas": 238,
-  "bytes": 471040
+  "fichas": 258,
+  "bytes": 479232
  },
  "ayto-banyoles/leg11": {
   "huella": "d6d83d61166e55e1720e5d73449fca0f0f998c28cf7da741248f172442028c40",
@@ -1712,10 +1712,10 @@
   "bytes": 454656
  },
  "ayto-blanes/leg10": {
-  "huella": "563e993e65863a27ae4933f677c8f49b48320e1292bee86d7dbb1ceddbd968b7",
+  "huella": "f792b1c3385338c03d83f00b5b5b52292928fb5ec78be69908bba77db96c8084",
   "votaciones": 461,
   "iniciativas": 387,
-  "fichas": 383,
+  "fichas": 387,
   "bytes": 712704
  },
  "ayto-blanes/leg11": {
@@ -1733,11 +1733,11 @@
   "bytes": 647168
  },
  "ayto-figueres/leg10": {
-  "huella": "cf6899723847b177dcd16093fe6424fa6d1f31fc771f2150e09421766dcab9e4",
+  "huella": "296111ed771337b10d0c920a17a5e58e73d603d9598db7e7c94a0aff3c2aa54e",
   "votaciones": 1436,
   "iniciativas": 1099,
-  "fichas": 1067,
-  "bytes": 1593344
+  "fichas": 1099,
+  "bytes": 1601536
  },
  "ayto-figueres/leg11": {
   "huella": "a230d438a38278ea86791f21b49fba55ab4eb29aaaee1d9dd7ca0c78411ee624",
@@ -1775,11 +1775,11 @@
   "bytes": 200704
  },
  "ayto-lloret-de-mar/leg10": {
-  "huella": "7862746157393720770ce8fe085e4d5bc99b96d08142c61b26b71e6791a3f89a",
+  "huella": "0b7db1628e55647bc962bef61282ab6602adb5cb47d43862a438976417e90cf0",
   "votaciones": 292,
   "iniciativas": 242,
-  "fichas": 236,
-  "bytes": 520192
+  "fichas": 242,
+  "bytes": 524288
  },
  "ayto-lloret-de-mar/leg11": {
   "huella": "58134c40d1af17dcf7b34928dadfe332d0c996cb028b20e36a5a5b6a7b34457f",
@@ -1796,11 +1796,11 @@
   "bytes": 565248
  },
  "ayto-olot/leg10": {
-  "huella": "81dcea972cf1210545cee226adca3920c7a535c6fd6b28e9958c45395bb15ef4",
+  "huella": "61f888e212745eaa0cd63b1da8834f39134263adc5c9cf47069186cea0691550",
   "votaciones": 517,
   "iniciativas": 455,
-  "fichas": 440,
-  "bytes": 700416
+  "fichas": 455,
+  "bytes": 704512
  },
  "ayto-olot/leg11": {
   "huella": "effcf6f9c4b878f363a5fa921d307476873df81636fd1c09484aa5a53093867c",
@@ -1852,18 +1852,18 @@
   "bytes": 847872
  },
  "ayto-roses/leg12": {
-  "huella": "dcbaa2a92797e7e22634814df2c73778d25e400e626bfdf8208fdb36a9c9cc3a",
-  "votaciones": 600,
-  "iniciativas": 491,
-  "fichas": 491,
-  "bytes": 770048
+  "huella": "c7deed37f6398aa8e593dcbcfa803e40e1f76f7a4ffd5437e4dcf014207f9a7b",
+  "votaciones": 616,
+  "iniciativas": 500,
+  "fichas": 500,
+  "bytes": 782336
  },
  "ayto-salt/leg10": {
-  "huella": "7a5930f58db9e93c2c8d6c844fc88c8a4c656bc5c21215c7541d773ec023bf45",
-  "votaciones": 419,
-  "iniciativas": 390,
-  "fichas": 377,
-  "bytes": 696320
+  "huella": "27fe8c3fd9b2d77a3d5946a60e48568080dc4fe6b55a127369b044bcf785e7d4",
+  "votaciones": 420,
+  "iniciativas": 391,
+  "fichas": 391,
+  "bytes": 700416
  },
  "ayto-salt/leg11": {
   "huella": "45a8d909ccc1c0923522e8145087eb43ee5c32c7698fd7954019e0b58396d2c4",
@@ -1880,11 +1880,11 @@
   "bytes": 598016
  },
  "ayto-sant-feliu-de-guixols/leg10": {
-  "huella": "9ec70366e81ed9de94aae46a1973b21f70fa0f7565f820ebedefd36ae89c9592",
+  "huella": "a90fd87c6354f9d625fdeb6efd6711c7d87db468d2d3f7baca609a9f51ac6abd",
   "votaciones": 345,
   "iniciativas": 299,
-  "fichas": 291,
-  "bytes": 548864
+  "fichas": 299,
+  "bytes": 552960
  },
  "ayto-sant-feliu-de-guixols/leg11": {
   "huella": "d63fda0dc3efa62c8810be1d882ea42c3b862374a2446790261802b40ba7d0f5",
@@ -1957,11 +1957,11 @@
   "bytes": 638976
  },
  "ayto-amposta/leg10": {
-  "huella": "ae29136793c2f036133e40849214425d71f5d5923d6e31cac785f88616b83037",
-  "votaciones": 575,
-  "iniciativas": 509,
-  "fichas": 482,
-  "bytes": 770048
+  "huella": "c7324bdee1be12e9aedfb44042bd66c41160776fc9697f0aa9e5066e53beb8d3",
+  "votaciones": 576,
+  "iniciativas": 510,
+  "fichas": 510,
+  "bytes": 786432
  },
  "ayto-amposta/leg11": {
   "huella": "db000b0157ddc4fed2bf8d03ec7236868fe657dac67ef595fad0e0ff35cd8bd8",
@@ -1999,11 +1999,11 @@
   "bytes": 569344
  },
  "ayto-cambrils/leg10": {
-  "huella": "b23c7c6c95263d0ad75766313c427c2d3f2a4cf63e4561596c28831f2ca23e7d",
-  "votaciones": 534,
-  "iniciativas": 525,
-  "fichas": 507,
-  "bytes": 847872
+  "huella": "808f4867dc7c135b7e23f0adb4d4a63dfc9cc9da3a599b4c6b947d769ddd3214",
+  "votaciones": 535,
+  "iniciativas": 526,
+  "fichas": 526,
+  "bytes": 856064
  },
  "ayto-cambrils/leg11": {
   "huella": "353ecbeb38525c769f9f419953ec5e3469391274b62f28321da41638c2e7fc7f",
@@ -2020,11 +2020,11 @@
   "bytes": 1830912
  },
  "ayto-reus/leg10": {
-  "huella": "7d9c975d4086d01ac8736491df1f20512889604361d192f3647f916b9d7cc25e",
+  "huella": "c58ab4445c13cde348713cbb8dc55bab1c6f20b9e9069623188c03adc3707364",
   "votaciones": 971,
   "iniciativas": 801,
-  "fichas": 766,
-  "bytes": 1286144
+  "fichas": 801,
+  "bytes": 1302528
  },
  "ayto-reus/leg11": {
   "huella": "17057930f840bd2ccc02655189b405ac687e74262858f08b54741f4948af29bc",
@@ -2055,11 +2055,11 @@
   "bytes": 450560
  },
  "ayto-tortosa/leg10": {
-  "huella": "8693ba310162e25658011e90822d8cb73f62a22d77168adb6d7fb8325212fec3",
+  "huella": "3290b3fe0555efcaf83a4dbb9f90cc2d6bb9c61b514b4fa648b1e3fc8e5a8686",
   "votaciones": 679,
   "iniciativas": 627,
-  "fichas": 614,
-  "bytes": 970752
+  "fichas": 627,
+  "bytes": 978944
  },
  "ayto-tortosa/leg11": {
   "huella": "3e039c2fb8f34612825cce5c7194e80323d40685b3ad17a5c6ab66992d931d8d",
@@ -2076,11 +2076,11 @@
   "bytes": 614400
  },
  "ayto-valls/leg10": {
-  "huella": "47de7e726bbe0c336748b46577faf1853cf494dc687809c208b5b940b13b5ebd",
+  "huella": "7ad380ff5852c824e6d955821281bdf33c324a8f1128311d6f762b6fe927366d",
   "votaciones": 291,
   "iniciativas": 272,
-  "fichas": 261,
-  "bytes": 491520
+  "fichas": 272,
+  "bytes": 495616
  },
  "ayto-valls/leg11": {
   "huella": "6f007afbae0769624c0d53a9f7f7d07e7f6fdc8bae6bc829bd90a6d99ddae091",
@@ -2097,11 +2097,11 @@
   "bytes": 434176
  },
  "ayto-el-vendrell/leg10": {
-  "huella": "f693ed85a76980dd7d108bb973e8b646d3e3af265036e97173c463d4cb033895",
+  "huella": "b9d741e4f9d940625a3549a34ea5eaa07422d6501c6426df5376608cc12e3967",
   "votaciones": 290,
   "iniciativas": 266,
-  "fichas": 259,
-  "bytes": 532480
+  "fichas": 266,
+  "bytes": 536576
  },
  "ayto-el-vendrell/leg11": {
   "huella": "186897395ae97d436a7dc0a4c3bed3946ffe5d6ced79a07626d502692d808c47",
@@ -2118,10 +2118,10 @@
   "bytes": 425984
  },
  "ayto-vila-seca/leg10": {
-  "huella": "3441ea0a2dfadd7fa9d187fb7307229955374a13070b36fb14c18775dc62952d",
+  "huella": "3ad350d1dc4c5ebe0c7cc109ddc17e5647a7108316012d308583d674eb323c11",
   "votaciones": 311,
   "iniciativas": 311,
-  "fichas": 302,
+  "fichas": 311,
   "bytes": 483328
  },
  "ayto-vila-seca/leg11": {
@@ -2132,17 +2132,17 @@
   "bytes": 544768
  },
  "ayto-vila-seca/leg12": {
-  "huella": "b9db80b182de940ed7dff75c3d5d9b55c6702b88542a2f6dbb0f7896ffa06cb3",
-  "votaciones": 234,
-  "iniciativas": 217,
-  "fichas": 217,
-  "bytes": 401408
+  "huella": "abc608f6014b29788e9f319c335c5dab698af015c03be46a9d2a7adc3b55f3d5",
+  "votaciones": 241,
+  "iniciativas": 224,
+  "fichas": 224,
+  "bytes": 405504
  },
  "ayto-salou/leg10": {
-  "huella": "de08ddb5bf70a1c992bb36fb2cd5c4820af9de45fe22e260adca9b0a3543bb43",
+  "huella": "34856485c70148961c067a04fae43f078e4f401dfd64c9f72b0efcdf9025ad7e",
   "votaciones": 420,
   "iniciativas": 367,
-  "fichas": 362,
+  "fichas": 367,
   "bytes": 655360
  },
  "ayto-salou/leg11": {

@@ -1,11 +1,11 @@
 // Generado por `python -m escrutinio web`. Ficheros de datos que carga la web, en orden.
 window.ESCRUTINIO_INDICE = {
- "generado": "2026-12-20T10:34:32+00:00",
+ "generado": "2026-12-27T11:30:50+00:00",
  "ficheros": [
   {
    "nombre": "comun",
-   "huella": "87b51614e45b2574",
-   "bytes": 135536
+   "huella": "0b846f83c6986008",
+   "bytes": 135556
   },
   {
    "nombre": "programas",
@@ -45,8 +45,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "congreso/leg15",
    "cuerpo": "congreso",
-   "huella": "debf321e264c4bad",
-   "bytes": 687497
+   "huella": "345b97ea7efe8bd2",
+   "bytes": 687501
   },
   {
    "nombre": "parl-AN/leg9",
@@ -75,8 +75,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "parl-AN/leg13",
    "cuerpo": "parl-AN",
-   "huella": "3b974f144ea66bca",
-   "bytes": 23816
+   "huella": "978ff4f809f61b23",
+   "bytes": 30652
   },
   {
    "nombre": "parl-AR/leg10",
@@ -111,8 +111,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "parl-AS/leg12",
    "cuerpo": "parl-AS",
-   "huella": "cad8aa9d6899a854",
-   "bytes": 142552
+   "huella": "cd04e0a0c72c4846",
+   "bytes": 142712
   },
   {
    "nombre": "parl-IB/leg8",
@@ -207,8 +207,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "parl-CB/leg11",
    "cuerpo": "parl-CB",
-   "huella": "a19a2054111b6091",
-   "bytes": 210088
+   "huella": "aae2f76f9b7b6ce4",
+   "bytes": 217008
   },
   {
    "nombre": "parl-CL/leg9",
@@ -339,8 +339,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "parl-EX/leg12",
    "cuerpo": "parl-EX",
-   "huella": "c08f139b06efc403",
-   "bytes": 64112
+   "huella": "d78c497e63e223f7",
+   "bytes": 65064
   },
   {
    "nombre": "parl-GA/leg10",
@@ -357,8 +357,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "parl-GA/leg12",
    "cuerpo": "parl-GA",
-   "huella": "bbe871cdce1790a6",
-   "bytes": 175964
+   "huella": "5021ba01912f2435",
+   "bytes": 176392
   },
   {
    "nombre": "parl-MC/leg9",
@@ -477,8 +477,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "jjgg-alava/leg12",
    "cuerpo": "jjgg-alava",
-   "huella": "28c995c43ec98809",
-   "bytes": 127075
+   "huella": "1f40d3854e44f625",
+   "bytes": 127243
   },
   {
    "nombre": "jjgg-bizkaia/leg6",
@@ -621,14 +621,14 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-alicante/leg12",
    "cuerpo": "ayto-alicante",
-   "huella": "0c5ccaadd0ad4780",
-   "bytes": 285370
+   "huella": "2667404f2abbd622",
+   "bytes": 287434
   },
   {
    "nombre": "ayto-badalona/leg10",
    "cuerpo": "ayto-badalona",
-   "huella": "d61e8236b8b16773",
-   "bytes": 338230
+   "huella": "f1b6d8224c15a23d",
+   "bytes": 338522
   },
   {
    "nombre": "ayto-badalona/leg11",
@@ -657,8 +657,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-calella/leg10",
    "cuerpo": "ayto-calella",
-   "huella": "ee65e009bf7001c5",
-   "bytes": 64337
+   "huella": "667fd69f6e468eed",
+   "bytes": 64621
   },
   {
    "nombre": "ayto-calella/leg11",
@@ -759,14 +759,14 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-esplugues-de-llobregat/leg12",
    "cuerpo": "ayto-esplugues-de-llobregat",
-   "huella": "b73205205973471e",
-   "bytes": 65528
+   "huella": "71a5ec91e67fb339",
+   "bytes": 67220
   },
   {
    "nombre": "ayto-les-franqueses-del-valles/leg10",
    "cuerpo": "ayto-les-franqueses-del-valles",
-   "huella": "7f2db0fb639ccb3d",
-   "bytes": 89907
+   "huella": "c303fa1bf427d3bc",
+   "bytes": 90155
   },
   {
    "nombre": "ayto-les-franqueses-del-valles/leg11",
@@ -801,8 +801,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-granollers/leg10",
    "cuerpo": "ayto-granollers",
-   "huella": "9797509ac55bbb6e",
-   "bytes": 119240
+   "huella": "fec751420aac692e",
+   "bytes": 119444
   },
   {
    "nombre": "ayto-granollers/leg11",
@@ -837,8 +837,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-igualada/leg10",
    "cuerpo": "ayto-igualada",
-   "huella": "08a3eb4cb051a4b7",
-   "bytes": 182358
+   "huella": "ed7d53d20a04a41b",
+   "bytes": 182762
   },
   {
    "nombre": "ayto-igualada/leg11",
@@ -855,8 +855,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-manlleu/leg10",
    "cuerpo": "ayto-manlleu",
-   "huella": "649e7c9d84176b99",
-   "bytes": 90825
+   "huella": "2db5d6f3b31b402d",
+   "bytes": 91085
   },
   {
    "nombre": "ayto-manlleu/leg11",
@@ -873,8 +873,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-manresa/leg10",
    "cuerpo": "ayto-manresa",
-   "huella": "a7be313a3be20937",
-   "bytes": 164261
+   "huella": "505a6544655495d6",
+   "bytes": 164473
   },
   {
    "nombre": "ayto-manresa/leg11",
@@ -903,8 +903,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-martorell/leg12",
    "cuerpo": "ayto-martorell",
-   "huella": "a4f1d77f9696748b",
-   "bytes": 36711
+   "huella": "83dda53411c18350",
+   "bytes": 37531
   },
   {
    "nombre": "ayto-el-masnou/leg10",
@@ -945,8 +945,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-molins-de-rei/leg10",
    "cuerpo": "ayto-molins-de-rei",
-   "huella": "7c650eb7633a0226",
-   "bytes": 147307
+   "huella": "7d1d0335632be818",
+   "bytes": 147895
   },
   {
    "nombre": "ayto-molins-de-rei/leg11",
@@ -957,8 +957,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-molins-de-rei/leg12",
    "cuerpo": "ayto-molins-de-rei",
-   "huella": "a88a71eea04aa54d",
-   "bytes": 89311
+   "huella": "44abb866f8319c42",
+   "bytes": 90215
   },
   {
    "nombre": "ayto-mollet-del-valles/leg10",
@@ -1011,8 +1011,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-pineda-de-mar/leg10",
    "cuerpo": "ayto-pineda-de-mar",
-   "huella": "f43081e87465088f",
-   "bytes": 74307
+   "huella": "c3c5003e2460fd59",
+   "bytes": 74599
   },
   {
    "nombre": "ayto-pineda-de-mar/leg11",
@@ -1029,8 +1029,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-el-prat-de-llobregat/leg10",
    "cuerpo": "ayto-el-prat-de-llobregat",
-   "huella": "8b8b05fa73c63d6a",
-   "bytes": 112946
+   "huella": "290f58f6e4f158ec",
+   "bytes": 113138
   },
   {
    "nombre": "ayto-el-prat-de-llobregat/leg11",
@@ -1059,50 +1059,50 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-ripollet/leg12",
    "cuerpo": "ayto-ripollet",
-   "huella": "37477ebe5421e16f",
-   "bytes": 61770
+   "huella": "1ab3532710890a70",
+   "bytes": 94538
   },
   {
    "nombre": "ayto-rubi/leg10",
    "cuerpo": "ayto-rubi",
-   "huella": "74ba0274d6d0c513",
-   "bytes": 190858
+   "huella": "0c1ab82f3c4d5ddc",
+   "bytes": 307338
   },
   {
    "nombre": "ayto-rubi/leg11",
    "cuerpo": "ayto-rubi",
-   "huella": "a3317043bebd7dcc",
-   "bytes": 175174
+   "huella": "b6c9649a75df9eb7",
+   "bytes": 264030
   },
   {
    "nombre": "ayto-rubi/leg12",
    "cuerpo": "ayto-rubi",
-   "huella": "766a85e83cc3e192",
-   "bytes": 155406
+   "huella": "3285314b62039768",
+   "bytes": 222454
   },
   {
    "nombre": "ayto-sabadell/leg10",
    "cuerpo": "ayto-sabadell",
-   "huella": "933c69c148c5a8f0",
-   "bytes": 204642
+   "huella": "4563c148e5169da2",
+   "bytes": 321106
   },
   {
    "nombre": "ayto-sabadell/leg11",
    "cuerpo": "ayto-sabadell",
-   "huella": "ef632c57792e18ad",
-   "bytes": 178510
+   "huella": "474c563f437b643a",
+   "bytes": 276554
   },
   {
    "nombre": "ayto-sabadell/leg12",
    "cuerpo": "ayto-sabadell",
-   "huella": "ab45fead28025d7f",
-   "bytes": 184618
+   "huella": "e12c18ec95320209",
+   "bytes": 282358
   },
   {
    "nombre": "ayto-sant-adria-de-besos/leg10",
    "cuerpo": "ayto-sant-adria-de-besos",
-   "huella": "27a86b0dab85438b",
-   "bytes": 157693
+   "huella": "93691a960c81f620",
+   "bytes": 199013
   },
   {
    "nombre": "ayto-sant-adria-de-besos/leg11",
@@ -1143,8 +1143,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-sant-cugat-del-valles/leg10",
    "cuerpo": "ayto-sant-cugat-del-valles",
-   "huella": "2407021a5ac2895e",
-   "bytes": 313279
+   "huella": "25276a399c2f6816",
+   "bytes": 315223
   },
   {
    "nombre": "ayto-sant-cugat-del-valles/leg11",
@@ -1161,8 +1161,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-sant-feliu-de-llobregat/leg10",
    "cuerpo": "ayto-sant-feliu-de-llobregat",
-   "huella": "5dd488c9d3f73b93",
-   "bytes": 217265
+   "huella": "169ea1986fe3f7d7",
+   "bytes": 221137
   },
   {
    "nombre": "ayto-sant-feliu-de-llobregat/leg11",
@@ -1191,8 +1191,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-vilassar-de-mar/leg10",
    "cuerpo": "ayto-vilassar-de-mar",
-   "huella": "8cbe9a98c9c6eb6a",
-   "bytes": 159425
+   "huella": "94b07b3e70cfda1c",
+   "bytes": 160409
   },
   {
    "nombre": "ayto-vilassar-de-mar/leg11",
@@ -1209,8 +1209,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-sant-just-desvern/leg10",
    "cuerpo": "ayto-sant-just-desvern",
-   "huella": "461e9c53632041a9",
-   "bytes": 175671
+   "huella": "e952282466553ed7",
+   "bytes": 176883
   },
   {
    "nombre": "ayto-sant-just-desvern/leg11",
@@ -1245,8 +1245,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-sant-quirze-del-valles/leg10",
    "cuerpo": "ayto-sant-quirze-del-valles",
-   "huella": "dc47c142a0cdf4d6",
-   "bytes": 153784
+   "huella": "56eab9d8be47a078",
+   "bytes": 154864
   },
   {
    "nombre": "ayto-sant-quirze-del-valles/leg11",
@@ -1275,8 +1275,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-barbera-del-valles/leg10",
    "cuerpo": "ayto-barbera-del-valles",
-   "huella": "38700d2e6cf7a544",
-   "bytes": 92880
+   "huella": "9d6a50958288728e",
+   "bytes": 94496
   },
   {
    "nombre": "ayto-barbera-del-valles/leg11",
@@ -1323,8 +1323,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-cerdanyola-del-valles/leg10",
    "cuerpo": "ayto-cerdanyola-del-valles",
-   "huella": "6eecc839d8f91a7d",
-   "bytes": 261007
+   "huella": "a54c9a9841995834",
+   "bytes": 261975
   },
   {
    "nombre": "ayto-cerdanyola-del-valles/leg11",
@@ -1335,8 +1335,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-cerdanyola-del-valles/leg12",
    "cuerpo": "ayto-cerdanyola-del-valles",
-   "huella": "4cc29eab077c8863",
-   "bytes": 294479
+   "huella": "f655bf7b03273557",
+   "bytes": 294483
   },
   {
    "nombre": "ayto-sitges/leg10",
@@ -1359,8 +1359,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-vic/leg10",
    "cuerpo": "ayto-vic",
-   "huella": "8219b320ace2e4d9",
-   "bytes": 250253
+   "huella": "d034684506f7bc4e",
+   "bytes": 251037
   },
   {
    "nombre": "ayto-vic/leg11",
@@ -1377,8 +1377,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-viladecans/leg10",
    "cuerpo": "ayto-viladecans",
-   "huella": "f0a0db8253a798c7",
-   "bytes": 235232
+   "huella": "5a726d291058b4e5",
+   "bytes": 236380
   },
   {
    "nombre": "ayto-viladecans/leg11",
@@ -1395,8 +1395,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-vilafranca-del-penedes/leg10",
    "cuerpo": "ayto-vilafranca-del-penedes",
-   "huella": "196e627f24763a22",
-   "bytes": 123580
+   "huella": "97155e92d6a8d4f4",
+   "bytes": 125848
   },
   {
    "nombre": "ayto-vilafranca-del-penedes/leg11",
@@ -1413,8 +1413,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-vilanova-i-la-geltru/leg10",
    "cuerpo": "ayto-vilanova-i-la-geltru",
-   "huella": "be7729cc7930b4b6",
-   "bytes": 328062
+   "huella": "125f9ba867742f9c",
+   "bytes": 332778
   },
   {
    "nombre": "ayto-vilanova-i-la-geltru/leg11",
@@ -1455,8 +1455,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-banyoles/leg10",
    "cuerpo": "ayto-banyoles",
-   "huella": "1519c7df6e297d6b",
-   "bytes": 90958
+   "huella": "f8d0d3438ce9b68d",
+   "bytes": 93094
   },
   {
    "nombre": "ayto-banyoles/leg11",
@@ -1473,8 +1473,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-blanes/leg10",
    "cuerpo": "ayto-blanes",
-   "huella": "5f36af562b68d66d",
-   "bytes": 168208
+   "huella": "4071d2c643982ab6",
+   "bytes": 168424
   },
   {
    "nombre": "ayto-blanes/leg11",
@@ -1491,8 +1491,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-figueres/leg10",
    "cuerpo": "ayto-figueres",
-   "huella": "87775bafcb052ec9",
-   "bytes": 378726
+   "huella": "7065ab8d191a17fa",
+   "bytes": 381270
   },
   {
    "nombre": "ayto-figueres/leg11",
@@ -1527,8 +1527,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-lloret-de-mar/leg10",
    "cuerpo": "ayto-lloret-de-mar",
-   "huella": "c316b008068d7f11",
-   "bytes": 113043
+   "huella": "691ec5fe0119a59d",
+   "bytes": 113603
   },
   {
    "nombre": "ayto-lloret-de-mar/leg11",
@@ -1545,8 +1545,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-olot/leg10",
    "cuerpo": "ayto-olot",
-   "huella": "9e1c49dd3749db1c",
-   "bytes": 162074
+   "huella": "5681c4e135801729",
+   "bytes": 163326
   },
   {
    "nombre": "ayto-olot/leg11",
@@ -1593,14 +1593,14 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-roses/leg12",
    "cuerpo": "ayto-roses",
-   "huella": "8f549b50636fc5de",
-   "bytes": 153799
+   "huella": "e4f823584883a55e",
+   "bytes": 158455
   },
   {
    "nombre": "ayto-salt/leg10",
    "cuerpo": "ayto-salt",
-   "huella": "14c9940e4ac7d0d2",
-   "bytes": 157098
+   "huella": "13019c71894c28a4",
+   "bytes": 158786
   },
   {
    "nombre": "ayto-salt/leg11",
@@ -1617,8 +1617,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-sant-feliu-de-guixols/leg10",
    "cuerpo": "ayto-sant-feliu-de-guixols",
-   "huella": "703c8b7878c063bd",
-   "bytes": 123111
+   "huella": "52c10013b00acbcb",
+   "bytes": 123819
   },
   {
    "nombre": "ayto-sant-feliu-de-guixols/leg11",
@@ -1683,8 +1683,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-amposta/leg10",
    "cuerpo": "ayto-amposta",
-   "huella": "de25b53d61425b82",
-   "bytes": 182217
+   "huella": "63ba8e0766e567fd",
+   "bytes": 185249
   },
   {
    "nombre": "ayto-amposta/leg11",
@@ -1719,8 +1719,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-cambrils/leg10",
    "cuerpo": "ayto-cambrils",
-   "huella": "56c006aec1481753",
-   "bytes": 212838
+   "huella": "09e304e0cfa7ebe8",
+   "bytes": 215394
   },
   {
    "nombre": "ayto-cambrils/leg11",
@@ -1737,8 +1737,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-reus/leg10",
    "cuerpo": "ayto-reus",
-   "huella": "86d1a99d33824add",
-   "bytes": 326518
+   "huella": "2baa4cd90eaabc1b",
+   "bytes": 330434
   },
   {
    "nombre": "ayto-reus/leg11",
@@ -1767,8 +1767,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-tortosa/leg10",
    "cuerpo": "ayto-tortosa",
-   "huella": "f0c064a839ea0621",
-   "bytes": 254593
+   "huella": "d83e0f79caf6a45f",
+   "bytes": 255741
   },
   {
    "nombre": "ayto-tortosa/leg11",
@@ -1785,8 +1785,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-valls/leg10",
    "cuerpo": "ayto-valls",
-   "huella": "2da57e0412222bf5",
-   "bytes": 111387
+   "huella": "b8da9b1e52e8c7ff",
+   "bytes": 112239
   },
   {
    "nombre": "ayto-valls/leg11",
@@ -1803,8 +1803,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-el-vendrell/leg10",
    "cuerpo": "ayto-el-vendrell",
-   "huella": "83813a899d523cdc",
-   "bytes": 127409
+   "huella": "df00d71ca3dc90db",
+   "bytes": 128177
   },
   {
    "nombre": "ayto-el-vendrell/leg11",
@@ -1821,8 +1821,8 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-vila-seca/leg10",
    "cuerpo": "ayto-vila-seca",
-   "huella": "6d13c54785cdc414",
-   "bytes": 104535
+   "huella": "25dfec728ce32139",
+   "bytes": 105287
   },
   {
    "nombre": "ayto-vila-seca/leg11",
@@ -1833,14 +1833,14 @@ window.ESCRUTINIO_INDICE = {
   {
    "nombre": "ayto-vila-seca/leg12",
    "cuerpo": "ayto-vila-seca",
-   "huella": "a7c8462b39d5003f",
-   "bytes": 70987
+   "huella": "b1233f0906ad54b0",
+   "bytes": 73431
   },
   {
    "nombre": "ayto-salou/leg10",
    "cuerpo": "ayto-salou",
-   "huella": "aac48d758e23aa84",
-   "bytes": 154007
+   "huella": "9044bca566b59051",
+   "bytes": 154239
   },
   {
    "nombre": "ayto-salou/leg11",
@@ -1911,55 +1911,55 @@ window.ESCRUTINIO_INDICE = {
  ],
  "avisos": {
   "jjgg-alava": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "motivo": "rechaza",
    "detalle": "HTTP Error 403: Forbidden",
-   "hasta": "2026-12-14"
+   "hasta": "2026-12-21"
   },
   "jjgg-bizkaia": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "motivo": "rechaza",
    "detalle": "HTTP Error 403: Forbidden",
    "hasta": "2026-06-17"
   },
   "jjgg-gipuzkoa": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "motivo": "rechaza",
    "detalle": "HTTP Error 403: Forbidden",
    "hasta": "2026-12-18"
   },
   "parl-AR": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "motivo": "sin_respuesta",
-   "detalle": "No se pudo descargar https://www.cortesaragon.es/Transcripciones-provisionales.2245.0.html?&no_cache=1: Remote end closed connection without response",
+   "detalle": "No se pudo descargar https://bases.cortesaragon.es/bases/original.nsf/$defaultview?ReadViewEntries&CollapseView&Count=100: <urlopen error timed out>",
    "hasta": "2026-05-28"
   },
   "parl-CT": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "motivo": "sin_respuesta",
-   "detalle": "No se pudo descargar https://www.parlament.cat/api/siapcerca/v1/document?id_document=3847408: <urlopen error timed out>",
+   "detalle": "No se pudo descargar https://www.parlament.cat/api/siapcerca/v1/document?id_document=3914468: <urlopen error timed out>",
    "hasta": "2026-11-05"
   },
   "parl-IB": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "motivo": "copia",
    "detalle": "https://www.parlamentib.es no responde (URLError)",
    "hasta": "2026-09-22"
   },
   "parl-NC": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "motivo": "rechaza",
    "detalle": "HTTP Error 403: Forbidden",
    "hasta": "2026-06-25"
   },
   "parl-PV": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "motivo": "sin_respuesta",
    "detalle": "No se pudo descargar https://www.legebiltzarra.eus/portal/es/transparencia/open-data?opcion=pleno: <urlopen error timed out>",
    "hasta": "2026-06-25"
   },
   "parl-VC": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "motivo": "sin_respuesta",
    "detalle": "No se pudo descargar https://www.cortsvalencianes.es/es/parlament-obert/transparencia/actividad/votaciones?items_per_page=100: <urlopen error timed out>",
    "hasta": "2026-10-14"
